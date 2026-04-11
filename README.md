@@ -1,3 +1,4 @@
+
 ##  Descrição
 Repositório com atividades e estudos voltados à modelagem de dados e consultas em banco de dados.
 
